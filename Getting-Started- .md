@@ -1,4 +1,4 @@
-# Waypoint: Learn how Free Code Camp Works
+1. Waypoint: Learn how Free Code Camp Works
 
 ![](http://i.imgur.com/RlEk2IF.jpg)
 
